@@ -1,0 +1,38 @@
+name: Price check (tek seferlik)
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: "Item id'leri (bosluklu)"
+        required: true
+jobs:
+  price:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch AH (tek sefer, zincir yok, commit yok)
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+          REGION: eu
+          RULESET: "15"
+          HOUSES: "123"
+        run: python fetch_ah.py
+      - name: Print prices
+        env:
+          ITEMS: ${{ inputs.items }}
+        run: |
+          python - <<'PY'
+          import json, os
+          d = json.load(open("data/house_123.json"))
+          print("FETCHED_AT", d["fetched_at"])
+          for i in os.environ["ITEMS"].split():
+              e = d["items"].get(i)
+              if not e:
+                  print("PRICE", i, "ilan yok"); continue
+              print("PRICE", i, "adet", e["n"], "en ucuz seviyeler (bakir,adet):", e["l"][:6])
+          PY
