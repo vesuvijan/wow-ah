@@ -1,0 +1,295 @@
+{
+ "name": "Docker Tuckalot",
+ "level": 60,
+ "race": "Human",
+ "className": "Hunter",
+ "guild": "mean girls",
+ "lastLogin": 1796052789000,
+ "fetchedAt": 1796076245896,
+ "fromCache": true,
+ "averageIlvl": 60,
+ "stats": {
+  "health": 3536,
+  "power": 3150,
+  "powerType": "Mana",
+  "strength": 63,
+  "agility": 351,
+  "stamina": 218,
+  "intellect": 114,
+  "spirit": 115,
+  "spellPower": 0,
+  "healing": 0,
+  "spellCrit": 13.48,
+  "spellHaste": 0,
+  "spellPenetration": 0,
+  "manaRegen": 0,
+  "attackPower": 698,
+  "meleeCrit": 14.75,
+  "meleeHaste": 0,
+  "rangedCrit": 15.63,
+  "armor": 2597,
+  "defense": 300,
+  "dodge": 13.23,
+  "parry": 7,
+  "block": 0
+ },
+ "items": [
+  {
+   "slot": "HEAD",
+   "id": 18421,
+   "name": "Backwood Helm",
+   "quality": "RARE",
+   "ilvl": 63,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_19.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "NECK",
+   "id": 15411,
+   "name": "Mark of Fordring",
+   "quality": "RARE",
+   "ilvl": 63,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_talisman_07.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "SHOULDER",
+   "id": 272736,
+   "name": "Premier Chainmail Pauldrons",
+   "quality": "RARE",
+   "ilvl": 60,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_18.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "CHEST",
+   "id": 275708,
+   "name": "Ghansurok Hide Tunic",
+   "quality": "RARE",
+   "ilvl": 61,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_10.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "WAIST",
+   "id": 272397,
+   "name": "Ranger's Belt",
+   "quality": "EPIC",
+   "ilvl": 60,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_25.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "LEGS",
+   "id": 11749,
+   "name": "Searingscale Leggings",
+   "quality": "RARE",
+   "ilvl": 53,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_03.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "FEET",
+   "id": 272713,
+   "name": "Premier Chainmail Boots",
+   "quality": "RARE",
+   "ilvl": 60,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_07.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "WRIST",
+   "id": 13211,
+   "name": "Slashclaw Bracers",
+   "quality": "RARE",
+   "ilvl": 60,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_07.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "HANDS",
+   "id": 16676,
+   "name": "Beaststalker's Gloves",
+   "quality": "RARE",
+   "ilvl": 59,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_10.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "FINGER_1",
+   "id": 17713,
+   "name": "Blackstone Ring",
+   "quality": "RARE",
+   "ilvl": 54,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_17.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "FINGER_2",
+   "id": 272408,
+   "name": "Cutthroat's Signet",
+   "quality": "RARE",
+   "ilvl": 65,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_01.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "TRINKET_1",
+   "id": 22321,
+   "name": "Heart of Wyrmthalak",
+   "quality": "RARE",
+   "ilvl": 61,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_bloodstone_01.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "TRINKET_2",
+   "id": 13965,
+   "name": "Blackhand's Breadth",
+   "quality": "RARE",
+   "ilvl": 63,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_armorkit_09.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "BACK",
+   "id": 22269,
+   "name": "Shadow Prowler's Cloak",
+   "quality": "RARE",
+   "ilvl": 63,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_20.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "MAIN_HAND",
+   "id": 13348,
+   "name": "Demonshear",
+   "quality": "RARE",
+   "ilvl": 63,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_sword_14.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "RANGED",
+   "id": 19107,
+   "name": "Bloodseeker",
+   "quality": "RARE",
+   "ilvl": 63,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_weapon_crossbow_07.jpg",
+   "enchant": "Scope (+5 Damage)"
+  },
+  {
+   "slot": "TABARD",
+   "id": 5976,
+   "name": "Guild Tabard",
+   "quality": "COMMON",
+   "ilvl": 1,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shirt_guildtabard_01.jpg",
+   "enchant": null
+  },
+  {
+   "slot": "AMMO",
+   "id": 11285,
+   "name": "Jagged Arrow",
+   "quality": "COMMON",
+   "ilvl": 45,
+   "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_weapon_shortblade_25.jpg",
+   "enchant": null
+  }
+ ],
+ "talents": [
+  {
+   "name": "Beast Mastery",
+   "points": 0,
+   "talents": []
+  },
+  {
+   "name": "Marksmanship",
+   "points": 20,
+   "talents": [
+    [
+     "Lethal Attacks",
+     5
+    ],
+    [
+     "Improved Stings",
+     3
+    ],
+    [
+     "Efficiency",
+     1
+    ],
+    [
+     "Careful Aim",
+     5
+    ],
+    [
+     "Lone Wolf",
+     1
+    ],
+    [
+     "Trueshot Aura",
+     1
+    ],
+    [
+     "Mortal Shots",
+     4
+    ]
+   ]
+  },
+  {
+   "name": "Survival",
+   "points": 31,
+   "talents": [
+    [
+     "Improved Tracking",
+     5
+    ],
+    [
+     "Deflection",
+     2
+    ],
+    [
+     "Savage Strikes",
+     2
+    ],
+    [
+     "Survivalist",
+     1
+    ],
+    [
+     "Clever Traps",
+     2
+    ],
+    [
+     "Surefooted",
+     3
+    ],
+    [
+     "Predator's Edge",
+     5
+    ],
+    [
+     "Resourcefulness",
+     2
+    ],
+    [
+     "Expose Prey",
+     2
+    ],
+    [
+     "Strider Kick",
+     1
+    ],
+    [
+     "Lightning Reflexes",
+     5
+    ],
+    [
+     "Lacerating Strikes",
+     1
+    ]
+   ]
+  }
+ ]
+}
