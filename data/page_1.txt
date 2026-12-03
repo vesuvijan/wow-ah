@@ -1,0 +1,576 @@
+Skip to Main Content
+WOW
+RETAIL
+FOREVER
+CLASSIC
+TBC
+MISTS
+···
+LOG IN WITH:
+Battle.net
+Email
+Register
+NEWSDATABASETOOLSGUIDESCOMMUNITYGO AD-FREEMORE
+FOREVER
+CLASSES
+CLASS CHANGES
+TALENT CALCULATOR
+TIER LISTS
+LEVELING
+DUNGEONS
+PROFESSIONS
+Keep Watching
+Report ad
+Remove All Ads
+Guides
+Dungeons
+Guide Contents
+Patch 1.60.1
+Sections
+Introduction
+Tier 0
+Shopping List
+Gold Costs
+Items to Buy or Craft
+Tier 0.5
+Deliana and Mokvar
+Part 1: Wrists
+Part 2: Belt and Gloves
+Part 3: Legs, Shoulders and Boots
+Part 4: Helm and Chest
+Tier 0.5 (Dungeon Set 2) Set Lists
+Guide Info
+Changelog
+How to Acquire Tier 0.5 Dungeon Sets in Forever
+By Wowhead
+Updated: 2026/11/26
+Related tools
+Dungeon Journal
+World Map
+TIER 0 AND 0.5 (DUNGEON SETS 1 AND 2) IN WOW: FOREVER
+Tier Set 0 (Dungeon Set 1) is acquired from drops (and some can be traded). You don't need to have all of the first set to start on acquiring the second set. In WoW: Forever, the Quest chain to acquire Tier 0.5 has been changed slightly, and you no longer need to complete the Silithus summons.
+
+
+This guide is a rework for Forever of this original guide, by Kiingy.
+
+
+
+You can start the Tier 0.5 quest chain at level 58; you only need the Tier 0 bracers to begin.
+TIER 0 (DUNGEON SET 1) IN WOW: FOREVER
+To begin, you'll need to get the D1 set. Each class has 3 BoE pieces (Belt, Wrist, Gloves). The first two, Belt and Wrist, are trash drops for all classes, and for Warlock, all 3 BoE pieces are trash drops. Helm, Chest, and Legs are all boss drops, with each dropping from the same boss for all classes. The remaining pieces drop from various bosses, different for each class.
+
+Important to note here is that the D2 quests are done in segments, meaning you do not need the full D1 set before you can start working on D2.
+
+Here is a table for each class showing where their respective gear drops.
+Hunter
+Mage
+Druid
+Warrior
+Priest
+Warlock
+Paladin
+Rogue
+Shaman
+Set: Beaststalker Armor	Type	Boss	Dungeon
+ Beaststalker's Belt	BoE	Trash	Blackrock Spire*
+ Beaststalker's Bindings	BoE	Trash	Blackrock Spire* / Stratholme*
+ Beaststalker's Gloves	BoE	War Master Voone	(Lower) Blackrock Spire
+ Beaststalker's Boots	BoP	Nerub'enkan	(Undead) Stratholme
+ Beaststalker's Mantle	BoP	Overlord Wyrmthalak	(Lower) Blackrock Spire
+ Beaststalker's Cap	BoP	Darkmaster Gandling	Scholomance
+ Beaststalker's Tunic	BoP	General Drakkisath	(Upper) Blackrock Spire
+ Beaststalker's Pants	BoP	Baron Rivendare	(Undead) Stratholme
+* Note: Distinctions for which side of Blackrock Spire (Upper or Lower) and Stratholme (Live or Undead) have been given where necessary. For cases where no distinction is given, the item will drop from either side.
+COMPLETE TIER 0.5 (DUNGEON SET 2) SHOPPING LIST IN WOW: FOREVER
+This list covers everything in the Dungeon Set 2 quest chain that can be bought or crafted ahead of time. Quest items that only drop while you are on the quest are not included.
+Tier 0.5 (Dungeon Set 2) Gold Costs
+The chain costs 220 in gold fees and vendor purchases. You will need to spend more gold than this on additional materials for each quest (detailed below).
+
+
+Cost	Amount	Part	Notes
+Hand-in fee	20	Part 1	Paid to Deliana or Mokvar with the samples
+Distiller fee	40	Part 2	Paid to Mux Manascrambler with the distiller materials
+ Fel Elemental Rod	40	Part 2	Sold by Vi'el in Darkwhisper Gorge, Winterspring
+ Hallowed Brazier	120	Part 4	Requires Honored with the Argent Dawn
+Report Ad
+Report ad
+Remove All Ads
+Tier 0.5 (Dungeon Set 2) Items to Buy or Craft
+These are the items you hand in during the chain that can be bought or crafted.
+
+
+Item	Amount	Part	Crafted By	Materials for the Full Amount
+ Delicate Arcanite Converter	1	Part 2	Engineering	1x  Arcanite Bar and 1x  Ironweb Spider Silk
+ Greater Eternal Essence	4	Part 2	Enchanting	Disenchanting
+ Stonescale Oil	10	Part 2	Alchemy	5x  Stonescale Eel and 5x  Leaded Vial. Each craft makes 2
+ Goblin Rocket Fuel	Extras	Part 2	Alchemy	1x  Firebloom, 1x  Volatile Rum and 1x Leaded Vial per craft. Each craft makes 2. You are given 8 during the chain
+ Dark Iron Bar	3	Part 3	Mining	24x  Dark Iron Ore
+ Mooncloth	3	Part 3	Tailoring	6x  Felcloth
+ Enchanted Leather	20	Part 3	Enchanting	20x  Rugged Leather and 20x  Lesser Eternal Essence
+ Cured Rugged Hide	4	Part 3	Leatherworking	2x  Rugged Hide and 2x  Refined Deeprock Salt. Each craft makes 2
+ Large Brilliant Shard	8	Part 3	Enchanting	Disenchanting
+ Dark Rune	4	Part 3	World Drop	-
+ Flask of Supreme Power	1	Part 4	Alchemy	30x  Dreamfoil, 10x  Mountain Silversage, 1x  Black Lotus and 1x  Crystal Vial
+TIER 0.5 (DUNGEON SET 2) IN WOW: FOREVER
+Dungeon Set 2 is acquired through a fairly lengthy, somewhat difficult, and expensive quest chain through which you upgrade D1 pieces.
+Important Note:
+If you have duplicates of a Dungeon One Set piece, store it in the bank when you hand in the quests to prevent all your duplicates from being consumed.
+DELIANA AND MOKVAR
+Deliana and Mokvar are the main questgivers for this chain.
+Alliance: Deliana
+ LOCATION
+Deliana
+Ironforge, The High Seat
+/way 44, 51
+In the throne room
+
+Tip: Click map to zoom
+Hide pins
+Ironforge
+Horde: Mokvar
+ LOCATION
+Mokvar
+Orgrimmar, Valley of Wisdom
+/way 38, 36
+In Thrall's room
+
+Tip: Click map to zoom
+Hide pins
+Orgrimmar
+PART 1: WRISTS
+The D2 quest chain starts off very easy.
+
+What you will need for this stage: 20
+Step 1: Collect 15 Samples
+ Alliance:  An Earnest Proposition
+
+Deliana sends you to Winterspring to collect 15x  Winterspring Blood Sample from any frostsaber or bear within the zone.
+ Horde:  An Earnest Proposition
+
+Mokvar sends you to Silithus to collect 15x  Silithus Venom Sample from any spider or scorpion within the zone.
+Note: Each class has its own version of this quest. The two linked above are the Hunter versions.
+Step 2: Turn In for the Tier 0.5 Wrists
+Once you've collected the samples, return them to your faction's quest giver along with 20 and you'll receive the D2 wrists.
+
+Remember to put any duplicates of the D1 gear you're exchanging for this stage of the quest series in your bank, or you may lose them!
+PART 2: BELT AND GLOVES
+Things start getting more difficult and expensive from here on.
+
+What you will need for this stage:
+
+What You Need	Amount	Made From / Notes
+Gold	80	40 for Mux, 40 for the  Fel Elemental Rod
+ Delicate Arcanite Converter	1	1x  Arcanite Bar (1x  Thorium Bar from 1x  Thorium Ore, plus 1x  Arcane Crystal) and 1x  Ironweb Spider Silk
+ Greater Eternal Essence	4	-
+ Stonescale Oil	10	5x  Stonescale Eel and 5x  Leaded Vial. Each craft makes 2
+ Volcanic Ash	25	Quest item, cannot be pre-gathered
+ Goblin Rocket Fuel	8 or more	You'll be given 8 of these from one of the quests, and you'll likely need extras. Each craft makes 2 from 1x  Firebloom, 1x  Volatile Rum and 1x  Leaded Vial
+Step 1: Find Mux Manascrambler
+This part begins with faction-specific quests.
+
+  A Supernatural Device
+  A Supernatural Device
+
+Both quests send you to speak to Mux Manascrambler in Gadgetzan, Tanaris.
+
+/way Tanaris 50, 27 Mux Manascrambler
+Tip: Click map to zoom
+Hide pins
+Tanaris
+Step 2: Materials for the Ectoplasmic Distiller
+ The Ectoplasmic Distiller
+
+Mux asks you to bring him the following materials needed to create the  Ectoplasmic Distiller, along with 40.
+1x  Delicate Arcanite Converter
+4x  Greater Eternal Essence
+10x  Stonescale Oil
+You will also be sent to collect 25x  Volcanic Ash, which can be collected in Burning Steppes. There's no specific area; it can be found everywhere within the zone.
+Step 3: Collect Ectoplasm
+ Hunting for Ectoplasm
+
+Mux sends you out to collect three different types of Ectoplasm from three zones.
+
+
+Ectoplasm	Amount	Dropped By	Zone
+ Scorched Ectoplasm	12	Tortured Sentinel, Tortured Druid	Silithus
+ Frozen Ectoplasm	12	Anguished Highborne, Suffering Highborne	Winterspring
+ Stable Ectoplasm	12	Unseen Servant, Hate Shrieker, Eyeless Watcher, Death Singer	Eastern Plaguelands
+
+
+For this, you will need to use the Ectoplasmic Distiller, which drops a physical object on the ground and consumes 1x  Goblin Rocket Fuel, close to the undead mobs mentioned above. You must stay within 20 yards of the device (you will have the  Ectoplasmic Distiller buff reapplied every 3 seconds while in range) and the undead mob must also die within 20 yards of the device. If you or the mob are outside this range when it dies, you won't be able to loot the ectoplasm. The device itself will last 5 minutes before despawning, and you'll need to resummon it.
+
+The best way to do this is to place the distiller close to the center of each area and pull mobs into its range, kiting if required. You will likely need extra fuel for all 36 ectoplasms. Once you've collected all the required items, return to Mux and hand in.
+
+
+Locations:
+
+Step 4: Collect the Magma Core
+ A Portable Power Source
+
+Mux sends you out to collect a  Magma Core from Magma Lord Bokk in Burning Steppes. It's a non-elite and very easy to kill. Collect the core and return to Mux.
+
+/way Burning Steppes 35.7, 56.2 Magma Lord Bokk
+Tip: Click map to zoom
+Hide pins
+Burning Steppes
+Step 5: Buy the Fel Elemental Rod
+ A Shifty Merchant
+
+Mux sends you out to buy 1x  Fel Elemental Rod from Vi'el in Winterspring. This annoying imp has set up shop surrounded by level 60+ elites in Darkwhisper Gorge and sells the rod for 40. Once you've got it, return to Mux.
+
+Note: According to player reports, the price goes up to 50 once you have this quest, so buy the rod early, before you pick the quest up.
+
+/way Winterspring 58, 78 Vi'el
+Tip: Click map to zoom
+Hide pins
+Winterspring
+Step 6: Return to Deliana or Mokvar
+  Return to Deliana
+  Return to Mokvar
+
+Mux gives you the  Extra-Dimensional Ghost Revealer and finally sends you to Deliana / Mokvar.
+Step 7: Turn In for the Tier 0.5 Gloves and Belt
+  Just Compensation
+  Just Compensation
+Note: Each class has its own version of this quest. The two linked above are the Hunter versions.
+
+Talk to Deliana / Mokvar again and you'll receive the D2 Gloves and Belt.
+
+Remember to put any duplicates of the D1 gear you're exchanging for this stage of the quest series in your bank, or you may lose them!
+PART 3: LEGS, SHOULDERS AND BOOTS
+What you will need for this stage:
+
+What You Need	Amount	Made From / Notes
+ Dark Iron Bar	3	24x  Dark Iron Ore
+ Mooncloth	3	6x  Felcloth
+ Enchanted Leather	20	20x  Rugged Leather and 20x  Lesser Eternal Essence
+ Cured Rugged Hide	4	2x  Rugged Hide and 2x  Refined Deeprock Salt. Each craft makes 2
+ Large Brilliant Shard	8	-
+ Dark Rune	4	-
+Step 1: Find Anthion Harmon
+  In Search of Anthion
+  In Search of Anthion
+
+Deliana / Mokvar sends you off to find and speak to Anthion Harmon, who is, unfortunately, dead. Head over to the Stratholme Main Gate entrance in Eastern Plaguelands and use your  Extra-Dimensional Ghost Revealer to see him. He can be found wandering on the bridge.
+
+/way Eastern Plaguelands 31.0, 12.8 Anthion Harmon
+Tip: Click map to zoom
+Hide pins
+Eastern Plaguelands
+Step 2: Save Ysida in Stratholme
+ Dead Man's Plea
+
+This quest takes place in Undead Stratholme.
+
+Anthion asks you to save Ysida Harmon from Baron Rivendare. Immediately after opening the second service gate, you will have 45 minutes to start fighting Rivendare. You do not need to kill him within 45 minutes; however, if your timer expires during the fight and you wipe, you will fail.
+Step 3: Return to Anthion
+ Proof of Life
+
+Ysida sends you back to Anthion with her locket to prove you saved her.
+Step 4: Materials for the Banner
+ Anthion's Strange Request
+
+Anthion asks you to bring him the following materials to craft the  Incomplete Banner of Provocation.
+3x  Dark Iron Bar
+20x  Enchanted Leather
+3x  Mooncloth
+4x  Cured Rugged Hide
+Step 5: Find Falrin Treeshaper in Dire Maul
+ Anthion's Old Friend
+
+Anthion sends you off to find Falrin Treeshaper in the library in Dire Maul North. To access the library, you'll need someone with the  Crescent Key, which is obtained from Pusillin in Dire Maul East.
+Step 6: Collect 25 Ogre Warbeads
+ Falrin's Vendetta
+
+Falrin asks you to collect 25x  Ogre Warbeads from any ogre within Dire Maul or Blackrock Spire. Once you have all 25, return to Falrin.
+Step 7: Jeering Spectre's Essence
+ The Instigator's Enchantment
+
+Falrin asks you to bring him 1x  Jeering Spectre's Essence. This drops from Eldreth Phantasm, Eldreth Spectre, Eldreth Spirit, or Eldreth Apparition in Dire Maul West.
+
+You'll also be required to bring him the following materials.
+8x  Large Brilliant Shard
+4x  Dark Rune
+Step 8: Defeat Theldren in Blackrock Depths
+ The Challenge
+
+Falrin gives you the finished  Banner of Provocation and asks you to retrieve the  Top Piece of Lord Valthalak's Amulet, which is held by Theldren in Blackrock Depths.
+
+To summon him, go to the Ring of the Law and drop the banner before High Justice Grimstone spawns to sentence you. He will show up as soon as you enter the center of the arena at the giant grate. Once you've killed him and gotten the amulet piece, return to Anthion outside Stratholme in Eastern Plaguelands.
+
+Step 9: Turn In for the Tier 0.5 Boots, Legs and Shoulders
+  Anthion's Parting Words
+  Anthion's Parting Words
+Note: Each class has its own version of this quest. The two linked above are the Hunter versions.
+
+Return to Deliana / Mokvar and you'll be rewarded with the D2 Boots, Legs, and Shoulders.
+
+Remember to put any duplicates of the D1 gear you're exchanging for this stage of the quest series in your bank, or you may lose them!
+PART 4: HELM AND CHEST
+What you will need for this stage:
+
+What You Need	Amount	Made From / Notes
+Gold	120	To buy the  Hallowed Brazier. You'll also need to be Honored with the Argent Dawn
+ Flask of Supreme Power	1	30x  Dreamfoil, 10x  Mountain Silversage, 1x  Black Lotus and 1x  Crystal Vial
+A group	-	To summon and kill Executor Asharell in Burning Steppes. In WoW: Forever, he replaces The Duke of Cynders, so the Twilight Cultist gear and Cenarion Circle reputation are no longer needed
+Step 1: Find Bodley
+  Bodley's Unfortunate Fate
+  Bodley's Unfortunate Fate
+
+Deliana / Mokvar sends you to meet another ghost, Bodley, who is sitting directly outside the Blackrock Spire entrance. Use the  Extra-Dimensional Ghost Revealer to see him.
+Step 2: Three Kings of Flame
+ Three Kings of Flame
+
+Bodley asks you to collect the remains of 3 named Fire Elementals, along with a  Hallowed Brazier.
+ Incendicite of Incendius - From Lord Incendius in Blackrock Depths.
+ Ember of Emberseer - From Pyroguard Emberseer in Upper Blackrock Spire, the first boss.
+Ash of Asharell - From Executor Asharell, a summoned elite in Burning Steppes.
+The first two are relatively easy, both from dungeons.
+
+The third is new in WoW: Forever and replaces the Silithus summon from the original chain. To spawn Executor Asharell, click the Forgotten Brazier in Burning Steppes. Only one player needs to click it. He is an elite and not a solo fight, so bring a group with a healer.
+
+Once you have all three, return to Bodley.
+
+The route to the Forgotten Brazier.
+
+
+The Forgotten Brazier sits inside the cave.
+Step 3: The Four Components of Importance
+Bodley will send you off to collect one of the four items below. The quest he offers you is random for each player, even within the same class and faction. While all the mobs you are sent to kill are elites, they're fairly easy to solo.
+
+
+Quest	Item	Location	Dropped By
+ Components of Importance	 Starbreeze Village Relic	Frostwhisper Gorge in Winterspring	Frostmaul Giant, Frostmaul Preserver
+ Components of Importance	 Druidical Remains	Hive'Regal in Silithus	Hive'Regal Spitfire, Hive'Regal Slavemaker, Hive'Regal Burrower, Hive'Regal Hive Lord, Hive'Regal Ambusher
+ Components of Importance	 Soul Ashes of the Banished	Purgation Isle in Hillsbrad Foothills	Writhing Mage, Condemned Cleric, Cursed Paladin, Condemned Monk, Condemned Acolyte, Cursed Justicar
+ Components of Importance	 Brilliant Sword of Zealotry	Tyr's Hand in Eastern Plaguelands	Scarlet Praetorian
+
+
+Once complete, return to Bodley.
+
+
+Locations:
+
+Step 4: The Left Piece of Valthalak's Amulet
+Bodley then asks you to find the Left Piece of Valthalak's Amulet. Like above you'll be given one of the four quests at random. You can loot the quest item from any of the bosses below, even if it's not the one you have the quest for (for example, if a group member summons it during their quest). However, each quest requires you to kill the specific boss for your particular quest as part of its objectives, so you'll need to do it anyway to be able to turn in.
+
+
+Quest	Dungeon	Boss to Kill	Summoned With	Summoned In
+ The Left Piece of Lord Valthalak's Amulet	Stratholme Live	Jarien and Sothos	 Brazier of Beckoning	Balnazzar's room
+ The Left Piece of Lord Valthalak's Amulet	Scholomance	Kormok	 Brazier of Beckoning	Ras Frostwhisper's room
+ The Left Piece of Lord Valthalak's Amulet	Lower Blackrock Spire	Mor Grayhoof	 Brazier of Beckoning	War Master Voone's room
+ The Left Piece of Lord Valthalak's Amulet	Dire Maul East	Isalien	 Brazier of Beckoning	Alzzin the Wildshaper's room
+
+
+Once complete, return to Bodley.
+Step 5: Collect Bloodkelp on Alcaz Island
+ I See Alcaz Island In Your Future...
+
+Bodley sends you to Alcaz Island in Dustwallow Marsh to collect 20x  Bloodkelp from the Naga. Alcaz Island is full of elite mobs, and they are very difficult to solo. You will likely need a group (2-3) to complete this. Once done, return to Bodley.
+Step 6: Four More Components of Importance
+Bodley will send you to collect one of the four items below.
+
+
+Quest	Item	Location	Dropped By
+ More Components of Importance	 Starbreeze Village Relic	Frostwhisper Gorge in Winterspring	Frostmaul Giant, Frostmaul Preserver
+ More Components of Importance	 Druidical Remains	Hive'Regal in Silithus	Hive'Regal Spitfire, Hive'Regal Slavemaker, Hive'Regal Burrower, Hive'Regal Hive Lord, Hive'Regal Ambusher
+ More Components of Importance	 Soul Ashes of the Banished	Purgation Isle in Hillsbrad Foothills	Writhing Mage, Condemned Cleric, Cursed Paladin, Condemned Monk, Condemned Acolyte, Cursed Justicar
+ More Components of Importance	 Brilliant Sword of Zealotry	Tyr's Hand in Eastern Plaguelands	Scarlet Praetorian
+
+
+Once complete, return to Bodley.
+
+
+Locations:
+
+Step 7: The Right Piece of Valthalak's Amulet
+Bodley will give you one of the four quests below at random to collect the right piece.
+
+
+Quest	Dungeon	Boss to Kill	Summoned With	Summoned In
+ The Right Piece of Lord Valthalak's Amulet	Stratholme Live	Jarien and Sothos	 Brazier of Beckoning	Balnazzar's room
+ The Right Piece of Lord Valthalak's Amulet	Scholomance	Kormok	 Brazier of Beckoning	Ras Frostwhisper's room
+ The Right Piece of Lord Valthalak's Amulet	Lower Blackrock Spire	Mor Grayhoof	 Brazier of Beckoning	War Master Voone's room
+ The Right Piece of Lord Valthalak's Amulet	Dire Maul East	Isalien	 Brazier of Beckoning	Alzzin the Wildshaper's room
+
+
+Once complete, return to Bodley.
+Step 8: Final Preparations
+ Final Preparations
+
+Bodley asks you to bring him 1x  Flask of Supreme Power and collect 40x  Blackrock Bracer. These are dropped from any orc in Lower/Upper Blackrock Spire.
+Step 9: Defeat Lord Valthalak
+ Mea Culpa, Lord Valthalak
+
+Bodley will give you the  Brazier of Beckoning and sends you to kill Lord Valthalak in Blackrock Spire. He is summoned in the room of The Beast. This can be a somewhat difficult fight. Rather than post the strategy here, there are many guides on how to defeat him from the original Classic run still available on his Wowhead page in the comments section.
+Step 10: Speak to the Spirit of Lord Valthalak
+ Return to Bodley
+
+After Lord Valthalak has been defeated, use  Lord Valthalak's Amulet on his corpse to summon Spirit of Lord Valthalak to turn in the quest. He sends you back to Bodley. The reward for this quest is the  Brazier of Invocation, a permanent item that allows you to summon any of the bosses from this quest chain, even those you did not get a quest to summon.
+Step 11: Return to Deliana or Mokvar
+  Back to the Beginning
+  Back to the Beginning
+
+Bodley sends you back to talk with Deliana / Mokvar.
+Step 12: Turn In for the Tier 0.5 Helm and Chest
+  Saving the Best for Last
+  Saving the Best for Last
+Note: Each class has its own version of this quest. The two linked above are the Hunter versions.
+
+Speak with Deliana / Mokvar again, and you'll be given your last pieces of D2, the Helm and Chest.
+
+Upon completion of Step 12, you will earn a Legacy Point, and a vendor will be available to purchase additional pieces.
+
+Remember to put any duplicates of the D1 gear you're exchanging for this stage of the quest series in your bank, or you may lose them!
+TIER 0.5 (DUNGEON SET 2) SET LISTS
+Here are the complete D2 sets for each class!
+Hunter
+Mage
+Druid
+Warrior
+Priest
+Warlock
+Paladin
+Rogue
+Shaman
+Set: Beastmaster Armor
+ Beastmaster's Belt
+ Beastmaster's Bindings
+ Beastmaster's Gloves
+ Beastmaster's Boots
+ Beastmaster's Mantle
+ Beastmaster's Cap
+ Beastmaster's Tunic
+ Beastmaster's Pants
+Wowhead
+Wowhead is the composite author encompassing general-interest guides and news, as well as representing many wonderful past and present writers.
+Author Page
+Comments (1)
+1 - 1 of 1
+Add your comment|Sort: newest first, oldest first, highest rated
+A
+A
+
+5
+
+	
+TheRealAmelio
+FOREVER
+6 DAYS AGO
+Stats for tier 0.5 is wrong, they are from Classic Wow
+
+4
+
+	
+
+Serenal
+<Classic & Forever Lead>
+FOREVER
+6 days ago
+
+These should update automatically once the database has the information. I am keeping an eye on it, though.
+
+
+
+1
+
+	
+
+Moltarr
+<Rare Premium User>
+FOREVER
+2 days ago
+
+Is there a way to tell which items have "placeholder" data from classic and which items have the real forever data?
+
+
+
+0
+
+	
+
+TheRealAmelio
+FOREVER
+yesterday at noon
+
+Will the stats automatically update though? The big change is that all Hybrid classes now have multiple sets for each specialisation, Druid have 4, will they all be listed here?
+1 - 1 of 1
+ 
+Contribute
+Add your comment
+Please keep the following in mind when posting a comment:
+Your comment must be in English or it will be removed.
+Unsure how to post? Check out our handy guide!
+You might want to proof-read your comments before posting them.
+Please post questions on our forums for quicker reply.
+Post a Comment
+You are not logged in. Please log in or register an account to add your comment.
+Report ad
+Remove All Ads
+Report ad
+Remove All Ads
+News
+Database
+Tools
+Guides
+Community
+Go Ad-Free
+More
+WOW GUIDES
+Class Guides
+Delve Guides
+Leveling Guides
+Mythic+ Guides
+Profession Guides
+Raid Guides
+Talent Calculator
+Tier Lists
+Midnight
+FOREVER GUIDES
+Forever Overview
+Class Guides
+Talent Calculator
+Tier Lists
+Professions
+Dungeons
+World Map
+Systems
+Raids
+Leveling
+Skyborne Race
+TBC CLASSIC GUIDES
+Attunement Guide
+Best in Slot Guides
+Class Guides
+Dungeon Guides
+Leveling Guides
+Profession Guides
+PvP Guides
+Quest Guides
+Raid Guides
+Reputation Guides
+MOP CLASSIC GUIDES
+Class Guides
+Profession Guides
+Dungeon Guides
+Raid Guides
+Quest Guides
+Reputation Guides
+Pet Battle Guides
+Scenario Guides
+Challenge Mode Guides
+Talent Calculator
+Tier Lists
+Top
+Need Help?
+User Tools
+About Us
+Advertise
+Your Privacy Rights
+Random Page
+Premium
+Privacy Policy
+Terms of Use
+Report Ad
+Report ad
+Remove All Ads
