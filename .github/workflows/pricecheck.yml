@@ -5,6 +5,8 @@ on:
       items:
         description: "Item id'leri (bosluklu)"
         required: true
+permissions:
+  contents: write
 jobs:
   price:
     runs-on: ubuntu-latest
@@ -36,3 +38,9 @@ jobs:
                   print("PRICE", i, "ilan yok"); continue
               print("PRICE", i, "adet", e["n"], "en ucuz seviyeler (bakir,adet):", e["l"][:6])
           PY
+      - name: Push fresh AH snapshot to branch pc (tek sefer, zincir yok)
+        run: |
+          git config user.name "wow-ah-bot"; git config user.email "bot@users.noreply.github.com"
+          rm -rf /tmp/pc && mkdir /tmp/pc && cp data/house_123.json /tmp/pc/
+          git checkout --orphan pc-tmp && git rm -rfq . && mkdir -p data && cp /tmp/pc/house_123.json data/
+          git add data/house_123.json && git commit -qm "fresh AH $(date -u +%FT%TZ)" && git push -f origin pc-tmp:pc
