@@ -1,0 +1,452 @@
+Report ad
+Skip to Main Content
+WOW
+RETAIL
+FOREVER
+CLASSIC
+TBC
+MISTS
+···
+LOG IN WITH:
+Battle.net
+Email
+Register
+NEWSDATABASETOOLSGUIDESCOMMUNITYGO AD-FREEMORE
+FOREVER
+CLASSES
+BEST IN SLOT
+TALENT CALCULATOR
+RAIDS
+TIER LISTS
+LEVELING
+DUNGEONS
+PROFESSIONS
+Report ad
+Remove All Ads
+Database
+NPCs
+Humanoids
+Help build out the Forever database
+Item stats stay hidden in Forever until someone actually discovers them, so the database can only be truly complete with your help. Download the Wowhead Client and help keep Wowhead's data up-to-date!
+Drop the Ads.
+Keep the Loot.
+
+
+Quick Facts
+
+Level: 58
+Classification: Elite
+React: A H
+Faction: Stormpike Guard
+Type: Humanoid
+Can repair
+Added in patch 1.13.2 "Classic"
+Health: 57,420
+
+
+
+
+
+
+Screenshots (1)
+
+
+
+Videos
+
+None yet – Suggest one!
+3D
+Thanthaldis Snowgleam <Stormpike Supply Officer>
+This NPC can be found in Alterac Mountains  (4).
+Tip: Click map to zoom
+Hide pins
+Alterac Mountains
+Find It on the Map.
+Open World Map
+Related
+Drops (12)
+Sells (36)
+Abilities (62)
+Sounds (8)
+Comments (7)
+Screenshots (1)
+1 - 36 of 36
+Filter these results
+	
+Changes
+	
+Name
+	
+ILvl
+	
+Req.
+	
+Versions
+	
+Side
+	
+Slot
+	
+Source
+	
+Type
+	
+Cost
+
+	Updated
+Stats changed, Effects changed	
+	
+Major Healing Draught
+Requires Stormpike Guard - Honored
+	55	45	
+			Vendors	
+Potion	10 12
+	Updated
+Stats changed, Effects changed	
+	
+Superior Healing Draught
+Requires Stormpike Guard - Friendly
+	45	35	
+			Vendors	
+Potion	5 6
+	Unchanged	
+	
+Major Mana Draught
+Requires Stormpike Guard - Honored
+	55	45	
+			Vendors	
+Potion	10 12
+	Unchanged	
+	
+Superior Mana Draught
+Requires Stormpike Guard - Friendly
+	45	35	
+			Vendors	
+Potion	5 6
+	Updated
+Reworded	
+	
+Stormpike Battle Charger
+Requires Stormpike Guard - Exalted
+	60	60	
+			Vendors	
+Mount	202 50
+	Unchanged	
+	
+Stormpike Battle Tabard
+Requires Stormpike Guard - Friendly
+	20		
+		Tabard	Vendors	
+Tabard	1 1 25
+	Unchanged	
+	
+Stormpike Battle Standard
+Requires Stormpike Guard - Revered
+	1		
+			Vendors	
+Consumable	5 6 25
+	Unchanged	
+	
+Stormpike Soldier's Cloak
+Requires Stormpike Guard - Honored
+	60	55	
+		Back	Vendors	
+Cloak	7 64 43
+	Unchanged	
+	
+Stormpike Sage's Cloak
+Requires Stormpike Guard - Honored
+	60	55	
+		Back	Vendors	
+Cloak	7 69 96
+	Unchanged	
+	
+Stormpike Plate Girdle
+Requires Stormpike Guard - Honored
+	60	55	
+		Waist	Vendors	
+Plate Armor	4 80 36
+	Unchanged	
+	
+Stormpike Mail Girdle
+Requires Stormpike Guard - Honored
+	60	55	
+		Waist	Vendors	
+Mail Armor	7 20 55
+	Unchanged	
+	
+Stormpike Leather Girdle
+Requires Stormpike Guard - Honored
+	60	55	
+		Waist	Vendors	
+Leather Armor	6 46
+	Unchanged	
+	
+Stormpike Cloth Girdle
+Requires Stormpike Guard - Honored
+	60	55	
+		Waist	Vendors	
+Cloth Armor	4 80 36
+	Unchanged	
+	
+Stormpike Soldier's Pendant
+Requires Stormpike Guard - Honored
+	60	55	
+		Neck	Vendors	
+Amulet	7 25 43
+	Unchanged	
+	
+Stormpike Sage's Pendant
+Requires Stormpike Guard - Honored
+	60	55	
+		Neck	Vendors	
+Amulet	7 25 43
+	Unchanged	
+	
+Electrified Dagger
+Requires Stormpike Guard - Revered
+	65	60	
+		One-Hand	Vendors	
+Dagger	32 4 60
+	Updated
+Stats changed, Damage changed	
+	
+Crackling Staff
+Requires Stormpike Guard - Revered
+	65	60	
+		Two-Hand	Vendors	
+Staff	40 35 7
+	Unchanged	
+	
+Stormstrike Hammer
+Requires Stormpike Guard - Revered
+	65	60	
+		One-Hand	Vendors	
+One-Handed Mace	32 51 51
+	Updated
+Effects changed	
+5
+	
+Alterac Manna Biscuit
+Requires Stormpike Guard - Honored
+	60	51	
+			Vendors	
+Food or Drink	70 87
+	Updated
+Stats changed, Effects changed	
+20
+	
+Alterac Heavy Runecloth Bandage
+Requires Stormpike Guard - Friendly
+	58		
+			Vendors	
+Bandage	81
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of Arcane Domination
+Requires Stormpike Guard - Exalted
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50 62 50
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of Shadow Force
+Requires Stormpike Guard - Exalted
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50 62 50
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of the Ice Lord
+Requires Stormpike Guard - Exalted
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50 62 50
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of Fiery Arcana
+Requires Stormpike Guard - Exalted
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50 62 50
+	Updated
+Stats changed, Level changed +1	
+	
+Lei of the Lifegiver
+Requires Stormpike Guard - Exalted
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50 62 50
+	Updated
+Stats changed, Level changed +1	
+	
+Therazane's Touch
+Requires Stormpike Guard - Exalted
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50 62 50
+	Unchanged	
+200
+	
+Ice Threaded Arrow
+Requires Stormpike Guard - Honored
+	54	51	
+		Ammo	Vendors	
+Arrow	60 75
+	Updated
+New icon	
+200
+	
+Ice Threaded Bullet
+Requires Stormpike Guard - Honored
+	54	51	
+		Ammo	Vendors	
+Bullet	60 75
+	Updated
+Effects changed	
+5
+	
+Bottled Alterac Spring Water
+Requires Stormpike Guard - Friendly
+	55	55	
+			Vendors	
+Consumable	50 62
+	Unchanged	
+	
+Harpy Hide Quiver
+Requires Stormpike Guard - Revered
+	60	55	
+		Bag	Vendors	
+Quiver	35 43 75
+	Unchanged	
+	
+Gnoll Skin Bandolier
+Requires Stormpike Guard - Revered
+	60	55	
+		Bag	Vendors	
+Ammo Pouch	35 43 75
+	Updated
+Stats changed, Effects changed +1	
+	
+The Immovable Object
+Requires Stormpike Guard - Exalted
+	60	60	
+		Shield	Vendors	
+Shield	80 52 38
+	Updated
+Stats changed, Damage changed +2	
+	
+The Unstoppable Force
+Requires Stormpike Guard - Exalted
+	60	55	
+		Two-Hand	Vendors	
+Two-Handed Mace	158 44 61
+	Updated
+Damage changed, Level changed +2	
+	
+The Lobotomizer
+Requires Stormpike Guard - Exalted
+	60	55	
+		One-Hand	Vendors	
+Dagger	127 23 26
+	Updated
+Stats changed, Level changed +2	
+	
+Don Julio's Band
+Requires Stormpike Guard - Exalted
+	60	55	
+		Finger	Vendors	
+Ring	76 50
+	Updated
+Stats changed, Effects changed +3	
+	
+Don Rodrigo's Band
+Requires Stormpike Guard - Exalted
+	60	60	
+		Finger	Vendors	
+Ring	76 50
+1 - 36 of 36
+ 
+Contribute
+Add your comment
+Submit a screenshot
+Suggest a video
+Submit your data
+Please keep the following in mind when posting a comment:
+Your comment must be in English or it will be removed.
+Unsure how to post? Check out our handy guide!
+You might want to proof-read your comments before posting them.
+Please post questions on our forums for quicker reply.
+Post a Comment
+You are not logged in. Please log in or register an account to add your comment.
+Report ad
+Remove All Ads
+News
+Database
+Tools
+Guides
+Community
+Go Ad-Free
+More
+WOW GUIDES
+Class Guides
+Delve Guides
+Leveling Guides
+Mythic+ Guides
+Profession Guides
+Raid Guides
+Talent Calculator
+Tier Lists
+Midnight
+FOREVER GUIDES
+Forever Overview
+Class Guides
+Talent Calculator
+Tier Lists
+Professions
+Dungeons
+World Map
+Systems
+Raids
+Leveling
+Skyborne Race
+TBC CLASSIC GUIDES
+Attunement Guide
+Best in Slot Guides
+Class Guides
+Dungeon Guides
+Leveling Guides
+Profession Guides
+PvP Guides
+Quest Guides
+Raid Guides
+Reputation Guides
+MOP CLASSIC GUIDES
+Class Guides
+Profession Guides
+Dungeon Guides
+Raid Guides
+Quest Guides
+Reputation Guides
+Pet Battle Guides
+Scenario Guides
+Challenge Mode Guides
+Talent Calculator
+Tier Lists
+Top
+Need Help?
+User Tools
+About Us
+Advertise
+Do Not Sell or Share My Personal Information
+Random Page
+Premium
+Privacy Policy
+Terms of Use
+Report Ad
+Report ad
+Remove All Ads

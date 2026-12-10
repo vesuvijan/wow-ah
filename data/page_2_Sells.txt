@@ -1,0 +1,421 @@
+Report ad
+Skip to Main Content
+WOW
+RETAIL
+FOREVER
+CLASSIC
+TBC
+MISTS
+···
+LOG IN WITH:
+Battle.net
+Email
+Register
+NEWSDATABASETOOLSGUIDESCOMMUNITYGO AD-FREEMORE
+FOREVER
+CLASSES
+BEST IN SLOT
+TALENT CALCULATOR
+RAIDS
+TIER LISTS
+LEVELING
+DUNGEONS
+PROFESSIONS
+Report ad
+Remove All Ads
+Database
+NPCs
+Humanoids
+Help build out the Forever database
+Item stats stay hidden in Forever until someone actually discovers them, so the database can only be truly complete with your help. Download the Wowhead Client and help keep Wowhead's data up-to-date!
+Drop the Ads.
+Keep the Loot.
+
+
+Quick Facts
+
+Level: 58
+Classification: Elite
+React: A H
+Faction: Stormpike Guard
+Type: Humanoid
+Worth:16 91
+Can repair
+Added in patch 1.13.2 "Classic"
+Health: 28,710
+
+
+
+
+
+
+Screenshots
+
+None yet – Submit one!
+
+
+Videos
+
+None yet – Suggest one!
+3D
+Gaelden Hammersmith <Stormpike Supply Officer>
+This NPC can be found in Alterac Valley .
+Tip: Click map to zoom
+Alterac Valley
+Gather info with the Wowhead Client
+Help keep the database up to date!
+Gains
+After killing this NPC you will gain:
+5 reputation with Frostwolf Clan (stops at Friendly)
+Related
+Drops (18)
+Sells (36)
+Abilities (4)
+Outfit (8)
+Sounds (7)
+Comments (25)
+Screenshots
+1 - 36 of 36
+Filter these results
+	
+Changes
+	
+Name
+	
+ILvl
+	
+Req.
+	
+Versions
+	
+Side
+	
+Slot
+	
+Source
+	
+Type
+	
+Cost
+
+	Updated
+Stats changed, Effects changed	
+	
+Major Healing Draught
+	55	45	
+			Vendors	
+Potion	9 41
+	Updated
+Stats changed, Effects changed	
+	
+Superior Healing Draught
+	45	35	
+			Vendors	
+Potion	4 70
+	Unchanged	
+	
+Major Mana Draught
+	55	45	
+			Vendors	
+Potion	9 41
+	Unchanged	
+	
+Superior Mana Draught
+	45	35	
+			Vendors	
+Potion	5
+	Updated
+Reworded	
+	
+Stormpike Battle Charger
+	60	60	
+			Vendors	
+Mount	800
+	Unchanged	
+	
+Stormpike Battle Tabard
+	20		
+		Tabard	Vendors	
+Tabard	94 11
+	Unchanged	
+	
+Stormpike Battle Standard
+	1		
+			Vendors	
+Consumable	4 70 58
+	Unchanged	
+	
+Stormpike Soldier's Cloak
+	60	55	
+		Back	Vendors	
+Cloak	7 55
+	Unchanged	
+	
+Stormpike Sage's Cloak
+	60	55	
+		Back	Vendors	
+Cloak	7 60 45
+	Unchanged	
+	
+Stormpike Plate Girdle
+	60	55	
+		Waist	Vendors	
+Plate Armor	4 74 42
+	Unchanged	
+	
+Stormpike Mail Girdle
+	60	55	
+		Waist	Vendors	
+Mail Armor	7 11 65
+	Unchanged	
+	
+Stormpike Leather Girdle
+	60	55	
+		Waist	Vendors	
+Leather Armor	5 93 3
+	Unchanged	
+	
+Stormpike Cloth Girdle
+	60	55	
+		Waist	Vendors	
+Cloth Armor	4 74 42
+	Unchanged	
+	
+Stormpike Soldier's Pendant
+	60	55	
+		Neck	Vendors	
+Amulet	6 74 32
+	Unchanged	
+	
+Stormpike Sage's Pendant
+	60	55	
+		Neck	Vendors	
+Amulet	6 74 32
+	Unchanged	
+	
+Electrified Dagger
+	65	60	
+		One-Hand	Vendors	
+Dagger	31 65 2
+	Updated
+Stats changed, Damage changed	
+	
+Crackling Staff
+	65	60	
+		Two-Hand	Vendors	
+Staff	39 85 25
+	Unchanged	
+	
+Stormstrike Hammer
+	65	60	
+		One-Hand	Vendors	
+One-Handed Mace	32 11 37
+	Updated
+Effects changed	
+5
+	
+Alterac Manna Biscuit
+	60	51	
+			Vendors	
+Food or Drink	65 88
+	Updated
+Stats changed, Effects changed	
+20
+	
+Alterac Heavy Runecloth Bandage
+	58		
+			Vendors	
+Bandage	75 29
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of Arcane Domination
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of Shadow Force
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of the Ice Lord
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50
+	Updated
+Stats changed, Level changed +2	
+	
+Tome of Fiery Arcana
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50
+	Updated
+Stats changed, Level changed +1	
+	
+Lei of the Lifegiver
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50
+	Updated
+Stats changed, Level changed +1	
+	
+Therazane's Touch
+	60	55	
+		Held In Off-hand	Vendors	
+Off-hand Frill	50
+	Unchanged	
+200
+	
+Ice Threaded Arrow
+	54	51	
+		Ammo	Vendors	
+Arrow	56 47
+	Updated
+New icon	
+200
+	
+Ice Threaded Bullet
+	54	51	
+		Ammo	Vendors	
+Bullet	56 47
+	Updated
+Effects changed	
+5
+	
+Bottled Alterac Spring Water
+	55	55	
+			Vendors	
+Consumable	50
+	Unchanged	
+	
+Harpy Hide Quiver
+	60	55	
+		Bag	Vendors	
+Quiver	35
+	Unchanged	
+	
+Gnoll Skin Bandolier
+	60	55	
+		Bag	Vendors	
+Ammo Pouch	35
+	Updated
+Stats changed, Effects changed +1	
+	
+The Immovable Object
+	60	60	
+		Shield	Vendors	
+Shield	79 52 97
+	Updated
+Stats changed, Damage changed +2	
+	
+The Unstoppable Force
+	60	55	
+		Two-Hand	Vendors	
+Two-Handed Mace	156 49
+	Updated
+Damage changed, Level changed +2	
+	
+The Lobotomizer
+	60	55	
+		One-Hand	Vendors	
+Dagger	125 66 17
+	Updated
+Stats changed, Level changed +2	
+	
+Don Julio's Band
+	60	55	
+		Finger	Vendors	
+Ring	75 55 55
+	Updated
+Stats changed, Effects changed +3	
+	
+Don Rodrigo's Band
+	60	60	
+		Finger	Vendors	
+Ring	75 55 55
+1 - 36 of 36
+ 
+Contribute
+Add your comment
+Submit a screenshot
+Suggest a video
+Submit your data
+Please keep the following in mind when posting a comment:
+Your comment must be in English or it will be removed.
+Unsure how to post? Check out our handy guide!
+You might want to proof-read your comments before posting them.
+Please post questions on our forums for quicker reply.
+Post a Comment
+You are not logged in. Please log in or register an account to add your comment.
+Report ad
+Remove All Ads
+News
+Database
+Tools
+Guides
+Community
+Go Ad-Free
+More
+WOW GUIDES
+Class Guides
+Delve Guides
+Leveling Guides
+Mythic+ Guides
+Profession Guides
+Raid Guides
+Talent Calculator
+Tier Lists
+Midnight
+FOREVER GUIDES
+Forever Overview
+Class Guides
+Talent Calculator
+Tier Lists
+Professions
+Dungeons
+World Map
+Systems
+Raids
+Leveling
+Skyborne Race
+TBC CLASSIC GUIDES
+Attunement Guide
+Best in Slot Guides
+Class Guides
+Dungeon Guides
+Leveling Guides
+Profession Guides
+PvP Guides
+Quest Guides
+Raid Guides
+Reputation Guides
+MOP CLASSIC GUIDES
+Class Guides
+Profession Guides
+Dungeon Guides
+Raid Guides
+Quest Guides
+Reputation Guides
+Pet Battle Guides
+Scenario Guides
+Challenge Mode Guides
+Talent Calculator
+Tier Lists
+Top
+Need Help?
+User Tools
+About Us
+Advertise
+Do Not Sell or Share My Personal Information
+Random Page
+Premium
+Privacy Policy
+Terms of Use
+Report Ad
+Report ad
+Remove All Ads
